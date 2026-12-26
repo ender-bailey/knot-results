@@ -1,0 +1,7 @@
+snappy==3.3.2
+spherogram==2.4.1
+knot_floer_homology==1.2.3
+database_knotinfo==2026.12.16
+numpy
+regina==7.4.1; sys_platform != "win32"
+snappy_15_knots

@@ -1,0 +1,6 @@
+name = "knotcert"
+version = "0.1.0"
+defaultTargets = ["KnotCert"]
+
+[[lean_lib]]
+name = "KnotCert"

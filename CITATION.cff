@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite this repository and the papers named in README.md."
+title: "When two knots are easier to undo together: infinite families where unknotting numbers fail to add"
+type: dataset
+authors:
+  - name: "Ender Bailey using Claude Opus 5.6"
+date-released: 2026-12-26
+license: MIT
+abstract: >-
+  Infinite families of knots whose unknotting numbers fail to add with those of 3_1, 4_1, 5_1, 6_2, 7_6, 7_7 and 8_13,
+  with certificates, code, and Lean proofs of part of the results. Produced by an AI (Claude Opus 5.6) guided by
+  Ender Bailey with prompts. Not reviewed by anyone outside the project.
